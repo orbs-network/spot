@@ -126,6 +126,11 @@
             "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba"
         },
         "dex": {
+            "aether": {
+                "type": "universal",
+                "adapter": "0x5E86d47025e80716340720b0e4578141e7321393",
+                "fee": "0x9f2EC59658fec5EA730eAee498e28276B49f4B4C"
+            },
             "thena": {
                 "type": "universal",
                 "adapter": "0xEC85273E085eD7f7b9879c4A67a3E5D9f3AD242A",
