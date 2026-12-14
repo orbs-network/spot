@@ -66,6 +66,8 @@ Notes:
 
 ## Deployment
 
+Set `FOUNDRY_AUTO_DETECT_REMAPPINGS=false` when deploying or verifying `launch` so optional submodules cannot change the CREATE2 addresses derived from `*.salt.launchAdapter` and `*.salt.launchFee`.
+
 Deploy the Robinhood solver adapters with the chain-managed signer:
 
 ```sh

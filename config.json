@@ -22,7 +22,9 @@
             "efAdapter": "0xa5425e0f84a7cf12c4213f57396810d808d88e43a65210786bd0d9a98a314728",
             "efFee": "0x14387b821c54f18e2a9351887a92cc79164a5ea0b88cfc3f36741eae6d4fd815",
             "htAdapter": "0x2ec50a8a136049da76c16f3dd12a8ed1b23f2bc91aca73c6a20cc8344e34f998",
-            "htFee": "0x2f902a86a7f6abeedc073e76cd33d4737f25189e18c8f450f16d2ffe14405242"
+            "htFee": "0x2f902a86a7f6abeedc073e76cd33d4737f25189e18c8f450f16d2ffe14405242",
+            "launchAdapter": "0x0000000000000000000000000000000000000000000000001b85ab2100000000",
+            "launchFee": "0x000000000000000000000000000000000000000000000000cbec1d0000000000"
         },
         "adapter": {
             "Velora": "0x0734715C561b342c1E5A06A32b509bDfD6c54f57"
@@ -75,8 +77,8 @@
             },
             "launch": {
                 "type": "universal",
-                "adapter": "0x3494137D433DcdB2ABaE920d23761F0E97AA62db",
-                "fee": "0x5Ed22B9935E18a64E2De1e2D176d36B1175c0d72"
+                "adapter": "0x1A00adA94236eaD0a6564FDC9310c882576fD4B1",
+                "fee": "0x1a00fEE22135eEAF877BBEF548131Bb242528dD9"
             }
         }
     },
