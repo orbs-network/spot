@@ -133,6 +133,11 @@
             "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba"
         },
         "dex": {
+            "aether": {
+                "type": "universal",
+                "adapter": "0x5E86d47025e80716340720b0e4578141e7321393",
+                "fee": "0x9f2EC59658fec5EA730eAee498e28276B49f4B4C"
+            },
             "thena": {
                 "type": "universal",
                 "adapter": "0xEC85273E085eD7f7b9879c4A67a3E5D9f3AD242A",
@@ -371,6 +376,11 @@
                 "router": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
                 "adapter": "0xf42106eBf985bF49b39eba0114F57FA05e7B52eD",
                 "fee": "0xde92da99D188Ceb54A11ec711EF52D808A6260B5"
+            },
+            "adoopt": {
+                "type": "universal",
+                "adapter": "0xE676d5e5c3E6971E3F15868dA18d42805CCd8df4",
+                "fee": "0x955e86c32f834fBE901A215A89b02C9b0E72a3d3"
             }
         }
     },
