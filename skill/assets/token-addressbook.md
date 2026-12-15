@@ -77,6 +77,14 @@ Token decimals below are verified onchain snapshots for convenience. Use them fo
 | `dai` | `18` | `0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb` |
 | `cbbtc` | `8` | `0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf` |
 
+## X Layer (`196`)
+
+| Symbol | Decimals | Address |
+| --- | ---: | --- |
+| `wokb` | `18` | `0xe538905cf8410324e03A5A23C1c177a474D59b2b` |
+| `usdc` | `6` | `0x74b7F16337b8972027F6196A17a631aC6dE26d22` |
+| `usdg` | `6` | `0x4ae46a509f6b1d9056937ba4500cb143933d2dc8` |
+
 ## MegaETH (`4326`)
 
 | Symbol | Decimals | Address |
