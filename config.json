@@ -90,7 +90,8 @@
             "Kyber": "0x6bbE14b2205a87FA0EAdE5f0795C7bb16B5347EA",
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
             "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
-            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f"
+            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "sushiswap": {
@@ -116,7 +117,8 @@
             "Kyber": "0x6bbE14b2205a87FA0EAdE5f0795C7bb16B5347EA",
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
             "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
-            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f"
+            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {}
     },
@@ -130,7 +132,8 @@
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
             "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
             "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f",
-            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba"
+            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "aether": {
@@ -174,7 +177,8 @@
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
             "Kyber": "0x6bbE14b2205a87FA0EAdE5f0795C7bb16B5347EA",
             "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba",
-            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f"
+            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "spooky": {
@@ -207,7 +211,8 @@
             "Kyber": "0x6bbE14b2205a87FA0EAdE5f0795C7bb16B5347EA",
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
             "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
-            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba"
+            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "teafi": {
@@ -224,7 +229,8 @@
             "Kyber": "0x6bbE14b2205a87FA0EAdE5f0795C7bb16B5347EA",
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
             "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
-            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f"
+            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "ring": {
@@ -246,7 +252,8 @@
             "Ring": "0x47e27973dA3e16dB13F8b713877b3A31623E0E5B",
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
             "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
-            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f"
+            "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "pancake": {
@@ -287,7 +294,8 @@
             "OpenOcean": "0xd2e68b1d1C5DBB2D6cC396c10C55017e01309C37",
             "Kyber": "0x6bbE14b2205a87FA0EAdE5f0795C7bb16B5347EA",
             "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba",
-            "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb"
+            "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "pancake": {
@@ -316,7 +324,8 @@
             "Ring": "0x47e27973dA3e16dB13F8b713877b3A31623E0E5B",
             "Kyber": "0x6bbE14b2205a87FA0EAdE5f0795C7bb16B5347EA",
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
-            "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d"
+            "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "ramses": {
@@ -360,7 +369,8 @@
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
             "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
             "Paraswap": "0x777A3e65a5473148D5d7abdFD2BB5bFB61b6432f",
-            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba"
+            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "blackhole": {
@@ -391,7 +401,8 @@
             "Kyber": "0x6bbE14b2205a87FA0EAdE5f0795C7bb16B5347EA",
             "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
-            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba"
+            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "ring": {
@@ -427,7 +438,8 @@
             "Kyber": "0x6bbE14b2205a87FA0EAdE5f0795C7bb16B5347EA",
             "OpenOcean": "0x2Be5260d030ff9A6040bA4292326B796ff1a055d",
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
-            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba"
+            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {}
     },
@@ -467,7 +479,8 @@
             "OpenOcean": "0xc7f07C830e22FCA94bF52F38C6707F9D396c6172",
             "Kyber": "0x6f4e5b8d7F6b037c62277992c39E7834D7C04596",
             "Magpie": "0x370AC766279eCD03dc1D8eb0E5A632a24A255EAb",
-            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba"
+            "Sushi": "0xA985f801ea74321AdcC9Ef88B394858CbA3F71ba",
+            "ZeroX": "0x196F49fafBC3A5B6BB3661660892978Ca3679927"
         },
         "dex": {
             "yowie": {
